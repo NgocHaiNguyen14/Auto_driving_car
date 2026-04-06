@@ -13,7 +13,7 @@ import sensor_msgs.point_cloud2 as pc2
 latest_points = None
 lock_lidar = threading.Lock()
 
-save_dir = "/home/sefas/Documents/Hai/Fusion/data1"
+save_dir = "/home/sefas/Documents/Hai/Fusion/data2"
 file_counter = 1
 
 # Ensure directory exists
